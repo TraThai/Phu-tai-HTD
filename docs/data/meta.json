@@ -1,16 +1,16 @@
 {
  "nguon": "https://www.nsmo.vn/dashboard/tonghop",
- "cap_nhat_luc": "2026-12-20T20:36+07:00",
+ "cap_nhat_luc": "2026-12-21T16:02+07:00",
  "phu_tai.csv": {
-  "so_ngay": 353,
+  "so_ngay": 354,
   "ngay_dau": "2026-01-01",
-  "ngay_cuoi": "2026-12-19"
+  "ngay_cuoi": "2026-12-20"
  },
  "co_cau_nguon.csv": {
-  "so_ngay": 353,
+  "so_ngay": 354,
   "ngay_dau": "2026-01-01",
-  "ngay_cuoi": "2026-12-19"
+  "ngay_cuoi": "2026-12-20"
  },
- "ngay_cuoi": "2026-12-19",
+ "ngay_cuoi": "2026-12-20",
  "can_lay_lai": {}
 }
